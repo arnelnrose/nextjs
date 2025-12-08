@@ -1,0 +1,113 @@
+================================================================================
+NEXT.JS VERSION CHECKING AND UPDATE COMMANDS
+================================================================================
+
+CURRENT VERSION: Next.js 16.0.7
+
+================================================================================
+1. HOW TO CHECK NEXT.JS VERSION
+================================================================================
+
+A. In package.json:
+   - Open package.json file
+   - Find "next" in dependencies section
+   - Current: "next": "16.0.7"
+
+B. In Terminal - Check installed version:
+   pnpm list next
+
+C. In Terminal - Check latest available version:
+   pnpm show next version
+
+D. In Terminal - Check all outdated packages:
+   pnpm outdated
+
+================================================================================
+2. HOW TO UPDATE NEXT.JS TO LATEST VERSION
+================================================================================
+
+A. Update Next.js only:
+   pnpm update next@latest
+
+B. Update Next.js and React packages:
+   pnpm update next@latest react@latest react-dom@latest
+
+C. Update Next.js and eslint-config-next (same version):
+   pnpm update next@latest eslint-config-next@latest
+
+D. Update all packages:
+   pnpm update --latest
+
+E. Update specific packages together:
+   pnpm update next@latest react@latest react-dom@latest eslint-config-next@latest
+
+================================================================================
+3. VERIFICATION AFTER UPDATE
+================================================================================
+
+A. Check if update was successful:
+   pnpm list next
+
+B. Check all installed versions:
+   pnpm list
+
+C. Check if there are still outdated packages:
+   pnpm outdated
+
+================================================================================
+4. ADDITIONAL USEFUL COMMANDS
+================================================================================
+
+A. Install specific Next.js version:
+   pnpm add next@<version-number>
+
+B. Check Next.js release notes:
+   - Visit: https://github.com/vercel/next.js/releases
+   - Or: https://nextjs.org/blog
+
+C. Clear pnpm cache (if there are issues):
+   pnpm store prune
+
+D. Reinstall dependencies (fresh install):
+   pnpm install
+
+================================================================================
+5. IMPORTANT NOTES
+================================================================================
+
+- When updating Next.js, you should also update eslint-config-next
+  to the same version to avoid conflicts
+
+- Your React 19.2.0 is compatible with latest Next.js versions
+
+- After updating, test first:
+  pnpm dev
+  
+- Check for breaking changes in Next.js release notes before updating
+  to a major version (e.g., 16.x to 17.x)
+
+- If there are errors after update, try:
+  1. Delete node_modules and .next folder
+  2. pnpm install
+  3. pnpm dev
+
+================================================================================
+RECOMMENDED UPDATE FLOW
+================================================================================
+
+1. Check current version:
+   pnpm list next
+
+2. Check latest version:
+   pnpm show next version
+
+3. Update Next.js and related packages:
+   pnpm update next@latest eslint-config-next@latest
+
+4. Verify update:
+   pnpm list next
+
+5. Test application:
+   pnpm dev
+
+================================================================================

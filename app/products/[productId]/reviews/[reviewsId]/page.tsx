@@ -6,9 +6,9 @@ const page = async ({ params }: { params: Promise<{ reviewsId: string; productId
         notFound();
     }
     return (
-        <div>
-            Details about review {reviewsId} for product {productId}
-        </div>
+        <h1 className="text-4xl font-bold p-6">
+            Review {reviewsId} for product {productId}
+        </h1>
     );
 };
 

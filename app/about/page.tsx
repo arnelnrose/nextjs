@@ -1,4 +1,3 @@
 export default function AboutPage() {
-    return <div>About Page</div>;
+    return <h1 className="text-4xl font-bold p-6">About Page</h1>;
 }
-
