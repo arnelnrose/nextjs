@@ -1,3 +1,13 @@
-export default function Home() {
-    return <h1 className="text-4xl font-bold p-6">Welcome to Next.js</h1>;
-}
+import Link from "next/link";
+
+const page = () => {
+    return (
+        <>
+            <h1 className="text-4xl font-bold p-6">Welcome home!</h1>
+            <Link href="/blog">Blog</Link>
+            <Link href="/about">About</Link>
+        </>
+    );
+};
+
+export default page;

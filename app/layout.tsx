@@ -2,8 +2,12 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-    title: "Next.js Dashboard",
-    description: "A dashboard built with Next.js",
+    title: {
+        default: "Next.js App",
+        template: "%s | Next.js App",
+        absolute: "Next.js App",
+    },
+    description: "A modern Next.js application",
 };
 
 interface RootLayoutProps {
